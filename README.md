@@ -24,6 +24,17 @@ This directory contains the supplementary material for the 4D-WAM paper. It is o
 </a>
 </p>
 
+## 📣 Updates
+
+- **Dec 2026** 🎉 Our 4D-WAM paper has been accepted to **AAAI 2027**!
+- **Dec 2026** 📊 Updated **RoboTwin-C2R and RoboDojo** results, plus **LIBERO, LIBERO-Plus, and LIBERO-Pro**. [Benchmark results](#benchmark-results)
+- **Oct 6, 2026** 🌐 Added the 4D-WAM project page. [Project page](https://lishanyqy.github.io/4DWAM/)
+- **Sep 18, 2026** 🤗 Added the 4D-WAM RoboTwin-Full checkpoint for FastWAM-Joint. [Hugging Face](https://huggingface.co/lishanyang/4dwam_fastwam_joint_robotwin_full)
+- **Sep 1, 2026** 🛠️ Fixed video frame normalization and gradient scaling for partial accumulation steps in Lingbot-VA.
+- **Aug 18, 2026** 🤗 Added the download link for the **4D-WAM-LIBERO (FastWAM-Joint)** checkpoint. [Hugging Face](https://huggingface.co/lishanyang/4dwam_fastwam_joint_libero)
+- **Aug 8, 2026** 📄 Submitted the first version of our preprint to arXiv. [arXiv:2608.08023](https://arxiv.org/abs/2608.08023)
+- **Aug 7, 2026** 🚀 Released the 4D-WAM training and evaluation code for both backbones. [FastWAM](FastWAM/README.md) · [Lingbot-VA](lingbot-va/README.md)
+
 ## What is 4D-WAM?
 
 4D-WAM augments World Action Models (WAMs) with explicit spatiotemporal awareness. Instead of relying only on video latents and action tokens, it introduces trajectory fields that describe how points move through space and time, giving the model a structured signal for object motion, scene dynamics, and action-conditioned change.
@@ -38,7 +49,35 @@ The method is designed as a lightweight post-training extension for existing WAM
 
 - [FastWAM](FastWAM/README.md): 4D-WAM implementation built on the FastWAM codebase, including configuration files, training scripts, preprocessing utilities, and evaluation entrypoints for LIBERO and RoboTwin.
 - [Lingbot-VA](lingbot-va/README.md): 4D-WAM implementation built on the Lingbot-VA codebase, including data preprocessing, post-training, TraceAnything integration, and simulation evaluation utilities.
- 
+
+## Benchmark Results
+
+4D-WAM results as reported by Xin et al. [PrismWAM, Tables 1 and 2](https://arxiv.org/html/2610.26564v1#S4.T1)
+
+### RoboTwin-C2R and RoboDojo
+
+| RoboTwin-C2R | Clean | Randomized | Average |
+|---|---:|---:|---:|
+| Success rate | 81.50% | 41.80% | **61.65%** |
+
+| RoboDojo | Generalization | Precision | Long horizon | Memory | Open | Overall |
+|---|---:|---:|---:|---:|---:|---:|
+| Score (/100) | 13.35 | 18.08 | 23.30 | 7.38 | 1.44 | **12.71** |
+| Success rate | 8.83% | 10.00% | 14.00% | 6.00% | 1.00% | **7.97%** |
+
+### LIBERO Performance and Transfer
+
+| LIBERO | Spatial | Object | Goal | Long | Overall |
+|---|---:|---:|---:|---:|---:|
+| Success rate | 98.8% | 99.5% | 98.6% | 97.4% | **98.6%** |
+
+| LIBERO-Plus | Camera | Robot | Language | Light | Background | Noise | Layout | Overall |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Success rate | 45.15% | 64.26% | 90.63% | 94.29% | 57.71% | 69.08% | 79.21% | **71.01%** |
+
+| LIBERO-Pro | Object | Position | Semantics | Task | Environment | Overall |
+|---|---:|---:|---:|---:|---:|---:|
+| Success rate | 80.75% | 3.90% | 95.85% | 21.10% | 40.10% | **48.34%** |
 
 ## Get Started
 
