@@ -21,6 +21,7 @@
   <div class="container">
     <a class="brand" href="#top">4D-<span>WAM</span></a>
     <ul>
+      <li><a href="#updates">Updates</a></li>
       <li><a href="#abstract">Abstract</a></li>
       <li><a href="#method">Method</a></li>
       <li><a href="#results">Results</a></li>
@@ -33,7 +34,7 @@
 
 <header class="hero" id="top">
   <div class="container">
-    <div class="venue">arXiv 2608.08023 &middot; cs.RO &middot; 2026</div>
+    <div class="venue">AAAI 2027 &middot; arXiv 2608.08023</div>
     <h1><span class="name">4D-WAM:</span> Infusing Spatiotemporal Awareness into World&nbsp;Action&nbsp;Models through Trajectory Fields</h1>
 
     <div class="authors">
@@ -80,6 +81,14 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"/></svg>
         Robot Videos
       </a>
+    </div>
+
+    <div class="updates tcard" id="updates">
+      <h2>Updates</h2>
+      <ul>
+        <li><time datetime="2026-12">Dec 2026</time><span>🎉 Our 4D-WAM paper has been accepted to <strong>AAAI 2027</strong>!</span></li>
+        <li><time datetime="2026-12">Dec 2026</time><span>📊 Updated <strong>RoboTwin-C2R and RoboDojo</strong> results, plus <strong>LIBERO, LIBERO-Plus, and LIBERO-Pro</strong>. <a href="#benchmark-results">Benchmark results</a></span></li>
+      </ul>
     </div>
   </div>
 </header>
@@ -251,6 +260,59 @@
             <tr><td>Extra inference cost</td><td>–</td><td><b>none</b></td><td><b>none</b></td></tr>
           </tbody>
         </table>
+        </div>
+      </div>
+    </div>
+
+    <div class="tables benchmark-results" id="benchmark-results" role="group" aria-label="4D-WAM benchmark results reported in PrismWAM">
+      <div class="tcard span2">
+        <h3>RoboTwin-C2R and RoboDojo</h3>
+        <p class="sub">4D-WAM results reported by Xin et al. <a href="https://arxiv.org/html/2610.26564v1#S4.T1">PrismWAM, Table 1</a></p>
+        <div class="twrap">
+          <table class="res" aria-label="4D-WAM on RoboTwin-C2R">
+            <thead><tr><th>RoboTwin-C2R</th><th>Clean</th><th>Randomized</th><th>Average</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Success rate</th><td>81.50%</td><td>41.80%</td><td><b>61.65%</b></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="twrap">
+          <table class="res" aria-label="4D-WAM on RoboDojo">
+            <thead><tr><th>RoboDojo</th><th>Generalization</th><th>Precision</th><th>Long horizon</th><th>Memory</th><th>Open</th><th>Overall</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Score (/100)</th><td>13.35</td><td>18.08</td><td>23.30</td><td>7.38</td><td>1.44</td><td><b>12.71</b></td></tr>
+              <tr><th scope="row">Success rate</th><td>8.83%</td><td>10.00%</td><td>14.00%</td><td>6.00%</td><td>1.00%</td><td><b>7.97%</b></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="tcard span2">
+        <h3>LIBERO Performance and Transfer</h3>
+        <p class="sub">4D-WAM results reported by Xin et al. <a href="https://arxiv.org/html/2610.26564v1#S4.T2">PrismWAM, Table 2</a></p>
+        <div class="twrap">
+          <table class="res" aria-label="4D-WAM on LIBERO">
+            <thead><tr><th>LIBERO</th><th>Spatial</th><th>Object</th><th>Goal</th><th>Long</th><th>Overall</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Success rate</th><td>98.8%</td><td>99.5%</td><td>98.6%</td><td>97.4%</td><td><b>98.6%</b></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="twrap">
+          <table class="res" aria-label="4D-WAM on LIBERO-Plus">
+            <thead><tr><th>LIBERO-Plus</th><th>Camera</th><th>Robot</th><th>Language</th><th>Light</th><th>Background</th><th>Noise</th><th>Layout</th><th>Overall</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Success rate</th><td>45.15%</td><td>64.26%</td><td>90.63%</td><td>94.29%</td><td>57.71%</td><td>69.08%</td><td>79.21%</td><td><b>71.01%</b></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="twrap">
+          <table class="res" aria-label="4D-WAM on LIBERO-Pro">
+            <thead><tr><th>LIBERO-Pro</th><th>Object</th><th>Position</th><th>Semantics</th><th>Task</th><th>Environment</th><th>Overall</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Success rate</th><td>80.75%</td><td>3.90%</td><td>95.85%</td><td>21.10%</td><td>40.10%</td><td><b>48.34%</b></td></tr>
+            </tbody>
+          </table>
         </div>
       </div>
     </div>
