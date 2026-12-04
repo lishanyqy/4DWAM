@@ -95,6 +95,7 @@ Start from the README of the base model you want to reproduce:
 |---|---|
 | 4D-WAM-LIBERO (FastWAM-Joint) | 🤗 [lishanyang/4dwam_fastwam_joint_libero](https://huggingface.co/lishanyang/4dwam_fastwam_joint_libero) |
 | 4D-WAM RoboTwin-Full (FastWAM-Joint) | 🤗 [lishanyang/4dwam_fastwam_joint_robotwin_full](https://huggingface.co/lishanyang/4dwam_fastwam_joint_robotwin_full) |
+| 4D-WAM RoboTwin Clean2Rand (Lingbot-VA) | 🤗 [lishanyang/4dwam_lingbot_robotwin_clean](https://huggingface.co/lishanyang/4dwam_lingbot_robotwin_clean) |
 
 ⚠️ Note: If you are unfamiliar with the WAM codebase, please consult the official documentation for detailed guidance.
 
